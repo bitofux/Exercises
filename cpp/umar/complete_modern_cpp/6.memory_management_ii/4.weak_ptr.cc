@@ -44,9 +44,9 @@ private:
 
 public:
     void SetValue(std::shared_ptr<int> p) {
-        std::cout << "count: " << p.use_count() << "\n";
+        // std::cout << "count: " << p.use_count() << "\n";
         m_value = p;
-        std::cout << "count: " << p.use_count() << "\n";
+        // std::cout << "count: " << p.use_count() << "\n";
     }
 
     void print() const {
@@ -71,6 +71,7 @@ int main() {
 }
 #endif
 
+#if 1
 class Printer {
 private:
     std::weak_ptr<int> m_value{};
@@ -104,3 +105,5 @@ int main() {
 
     pri.print();
 }
+
+#endif
